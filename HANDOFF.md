@@ -26,7 +26,7 @@ Source of truth for rules and content is `clockout_trojan_horse_kit/`; this file
   - New `## 7. Verification Log — 2026-12-15` listing what was verified, what could not be verified, and what was not performed
 - **Shared docs updated** to note the enrichment (without changing the underlying 96-row spreadsheet stats): `AGENTS.md`, `01_context/01_conversation_context_and_strategy.md`, `02_businesses/00_prospect_portfolio_overview.md`, `04_execution_playbooks/01_owner_enrichment_sop.md`.
 - **Zip rebuilt**: `clockout_trojan_horse_playbook_and_prompts-v2.zip` (35 Markdown files, verified identical to `clockout_trojan_horse_kit/`, excluding `.DS_Store`).
-- **No git repo.** No commits exist. Dossier verification logs are the record.
+- **Git repo:** `https://github.com/donovinsims/clockout-trojan-horse-playbook-and-prompts-v2` (private, branch `main`). Initial commit `235eed9` contains the full kit + this handoff. Keep the repo private — it contains third-party business contact data and prospect research.
 - **Pre-edit backup** (temporary, may be cleared by OS): `/private/var/folders/j1/bm9p1j8s5gjd3wp0gvmwdqwr0000gq/T/opencode/clockout_backup_20261215_202854`.
 
 ### Not done yet (this is the new agent's work)
@@ -119,6 +119,7 @@ The rule: **ship 1 tool to 5 verified owners before building the second tool.**
 - `clockout_trojan_horse_kit/04_execution_playbooks/01_owner_enrichment_sop.md`
 - `clockout_trojan_horse_playbook_and_prompts-v2.zip` (rebuilt; matches kit)
 - `HANDOFF.md` (this file; not inside the zip)
+- `.gitignore` (excludes `.DS_Store`) and the initial git commit (`235eed9`), pushed to the private GitHub repo
 
 The other 86 prospect docs in `02_businesses/all_96_by_category/` were not changed.
 

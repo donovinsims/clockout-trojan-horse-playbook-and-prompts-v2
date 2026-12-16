@@ -3,6 +3,7 @@
 > **New AI agent starting here? Read `HANDOFF.md` first.** It records project state as of 2026-12-15 (Top 10 enrichment complete; tools not yet built), exact next steps, hard rules, open caveats, and research notes.
 
 ## Repo at a glance
+- GitHub: private repo `donovinsims/clockout-trojan-horse-playbook-and-prompts-v2`, branch `main`. Commit kit changes and push; rebuild the zip whenever kit content changes.
 - Markdown-only go-to-market kit for Clockout: no application code, package manifest, build, lint, or test suite. Do not invent npm/test commands.
 - Source of truth is `clockout_trojan_horse_kit/`. The root `clockout_trojan_horse_playbook_and_prompts-v2.zip` is a packaged copy of the 35 kit Markdown files (verified byte-identical on 2026-12-15); rebuild or flag it as stale whenever kit content changes.
 - Start with `clockout_trojan_horse_kit/CLAUDE.md` (operating manual + context router), then `clockout_trojan_horse_kit/README.md`. Every content doc starts with a `Load for:` trigger line; load only the docs matching the task and preserve that first line when adding or editing docs. Paths below beginning `01_context/`, `02_businesses/`, `03_tools_and_master_prompts/`, or `04_execution_playbooks/` live inside `clockout_trojan_horse_kit/`.
